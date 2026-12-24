@@ -1,0 +1,6 @@
+{
+  "name": "Gurukul Vidya Mandir",
+  "description": "Official school portal app for Gurukul Vidya Mandir (CBSE Curriculum, Nariyar, Motipur, Muzaffarpur) featuring notices, academics, facilities, gallery, admission form, fee structure, timetable, exam results, teacher attendance photo upload, and contact services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

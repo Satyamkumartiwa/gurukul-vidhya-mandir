@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Gurukul Vidya Mandir</string>
+    <string name="school_name_caps">GURUKUL VIDYA MANDIR</string>
+    <string name="school_affiliation">C.B.S.E. Curriculum</string>
+    <string name="school_trust">A Unit of OM SHAKTI Social &amp; Educational Welfare Trust</string>
+    <string name="school_motto_hindi">“शिक्षा ही सफलता की कुंजी है”</string>
+    <string name="school_tagline_english">Educate • Empower • Excel</string>
+    <string name="school_email">info@gurukulvidyamandir.com</string>
+    <string name="school_phone_display">9142743094 / 9304438922</string>
+    <string name="school_phone_primary">9142743094</string>
+    <string name="school_phone_secondary">9304438922</string>
+    <string name="school_address_full">Nariyar, Near Panchmukhi Hanuman Mandir, Motipur, Muzaffarpur - 843109</string>
+    <string name="school_address_short">Nariyar, Motipur, Muzaffarpur, Bihar – 843109</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_about">School</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_admission">Admission</string>
+
+    <string name="cd_school_crest">Gurukul Vidya Mandir official crest emblem</string>
+    <string name="cd_hero_banner">Students smiling in front of Gurukul Vidya Mandir campus</string>
+    <string name="cd_campus_building">Gurukul Vidya Mandir school building and courtyard</string>
+    <string name="cd_smart_classroom">Smart classroom with digital board and students</string>
+    <string name="cd_call_school">Call school office</string>
+    <string name="cd_email_school">Email school office</string>
+    <string name="cd_whatsapp_school">Message school on WhatsApp</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_menu">Open navigation drawer</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_selected_attendance_photo">Selected teacher attendance photo</string>
+    <string name="cd_gallery_photo">School gallery photo</string>
+    <string name="cd_school_map">Open school location in Maps</string>
+</resources>

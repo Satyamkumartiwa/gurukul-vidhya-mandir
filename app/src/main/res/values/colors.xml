@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gurukul_navy">#FF0B3579</color>
+    <color name="gurukul_navy_dark">#FF082558</color>
+    <color name="gurukul_crimson">#FFC81018</color>
+    <color name="gurukul_gold">#FFF59E0B</color>
+    <color name="gurukul_sky_soft">#FFEEF4FC</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
